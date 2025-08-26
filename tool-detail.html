@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>工具详情 - AI工具导航</title>
+    <meta name="description" content="详细了解AI工具的功能、特点和使用场景，帮助你做出最佳选择。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><i class="fas fa-robot"></i> AI工具导航</a>
+            </div>
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="tools.html">工具库</a></li>
+                    <li><a href="news.html">AI新闻</a></li>
+                    <li><a href="learn.html">AI学习</a></li>
+                </ul>
+            </nav>
+            <div class="search-container">
+                <form action="search.html">
+                    <input type="text" placeholder="搜索AI工具..." name="q">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+            <div class="submit-btn">
+                <a href="submit.html" class="btn">提交工具</a>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- 移动端菜单 -->
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="tools.html">工具库</a></li>
+            <li><a href="news.html">AI新闻</a></li>
+            <li><a href="learn.html">AI学习</a></li>
+            <li><a href="submit.html" class="btn">提交工具</a></li>
+        </ul>
+    </div>
+
+    <!-- 工具详情页面内容 -->
+    <main class="tool-detail-page">
+        <div class="container">
+            <div class="tool-breadcrumb">
+                <a href="index.html">首页</a> &gt; <a href="tools.html">工具库</a> &gt; <a href="tools.html?category=chatbots">AI聊天机器人</a> &gt; 工具详情
+            </div>
+
+            <div class="tool-detail-container">
+                <!-- 工具核心信息区 -->
+                <div class="tool-header">
+                    <div class="tool-logo">
+                        <img src="https://via.placeholder.com/120" alt="工具Logo">
+                    </div>
+                    <div class="tool-info">
+                        <h1 id="tool-name">智能助手AI</h1>
+                        <p class="tool-slogan">你的个人AI助手，随时随地为你提供帮助</p>
+                        <div class="tool-tags">
+                            <span class="tag category">AI聊天机器人</span>
+                            <span class="tag pricing">免费</span>
+                            <span class="tag language">中文</span>
+                            <span class="tag platform">Web</span>
+                        </div>
+                        <div class="tool-links">
+                            <a href="#" class="btn primary" target="_blank"><i class="fas fa-external-link-alt"></i> 访问官网</a>
+                            <a href="#" class="btn secondary"><i class="fas fa-heart"></i> 收藏</a>
+                            <a href="#" class="btn secondary"><i class="fas fa-share-alt"></i> 分享</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 工具标签页 -->
+                <div class="tool-tabs">
+                    <button class="tab-btn active" data-tab="description">详细介绍</button>
+                    <button class="tab-btn" data-tab="features">功能特点</button>
+                    <button class="tab-btn" data-tab="screenshots">截图展示</button>
+                </div>
+
+                <!-- 标签页内容 -->
+                <div class="tab-content active" id="description">
+                    <div class="tool-description">
+                        <h2>关于智能助手AI</h2>
+                        <p>智能助手AI是一款功能强大的人工智能聊天工具，能够帮助用户解决各种问题、提供信息查询、生成内容等多种服务。它基于最新的大语言模型，拥有丰富的知识库和强大的理解能力。</p>
+                        <p>无论你是需要写作助手、学习辅导、创意生成还是日常咨询，智能助手AI都能为你提供快速、准确的回应。它支持多轮对话，能够理解上下文，并根据用户需求提供个性化的服务。</p>
+                    </div>
+
+                    <div class="tool-details">
+                        <h3>关键信息</h3>
+                        <div class="details-grid">
+                            <div class="detail-item">
+                                <h4>主要功能</h4>
+                                <ul>
+                                    <li>智能对话交互</li>
+                                    <li>内容创作辅助</li>
+                                    <li>信息查询与总结</li>
+                                    <li>问题解答与分析</li>
+                                    <li>语言翻译</li>
+                                </ul>
+                            </div>
+                            <div class="detail-item">
+                                <h4>付费模式</h4>
+                                <p>基础功能完全免费，高级功能需要订阅</p>
+                            </div>
+                            <div class="detail-item">
+                                <h4>适用平台</h4>
+                                <ul>
+                                    <li><i class="fas fa-globe"></i> Web</li>
+                                    <li><i class="fab fa-android"></i> Android</li>
+                                    <li><i class="fab fa-apple"></i> iOS</li>
+                                </ul>
+                            </div>
+                            <div class="detail-item">
+                                <h4>支持语言</h4>
+                                <ul>
+                                    <li>中文</li>
+                                    <li>英文</li>
+                                    <li>日文</li>
+                                    <li>韩文</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="features">
+                    <div class="tool-features">
+                        <h2>功能特点</h2>
+                        <div class="features-grid">
+                            <div class="feature-item">
+                                <i class="fas fa-comments"></i>
+                                <h3>自然语言交互</h3>
+                                <p>支持自然、流畅的对话交互，理解上下文和复杂指令</p>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-brain"></i>
+                                <h3>智能学习能力</h3>
+                                <p>能够从对话中学习，不断优化回答质量和准确性</p>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-file-alt"></i>
+                                <h3>内容生成</h3>
+                                <p>支持文章、邮件、报告等多种类型内容的生成与优化</p>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-search"></i>
+                                <h3>信息查询</h3>
+                                <p>快速准确地回答各类知识问题，提供详细解释和依据</p>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-language"></i>
+                                <h3>多语言支持</h3>
+                                <p>支持多种语言的对话和翻译，打破语言障碍</p>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <h3>隐私保护</h3>
+                                <p>严格保护用户隐私，不会存储敏感对话内容</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="screenshots">
+                    <div class="tool-screenshots">
+                        <h2>截图展示</h2>
+                        <div class="screenshots-grid">
+                            <img src="https://via.placeholder.com/600x400?text=智能助手AI+界面截图1" alt="智能助手AI界面截图1">
+                            <img src="https://via.placeholder.com/600x400?text=智能助手AI+界面截图2" alt="智能助手AI界面截图2">
+                            <img src="https://via.placeholder.com/600x400?text=智能助手AI+界面截图3" alt="智能助手AI界面截图3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 相似工具推荐 -->
+            <div class="similar-tools">
+                <h2>相似工具推荐</h2>
+                <div class="tool-grid">
+                    <!-- 相似工具卡片会通过JavaScript动态加载 -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html"><i class="fas fa-robot"></i> AI工具导航</a>
+                    <p>发现最适合你的AI工具</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="tools.html">工具库</a></li>
+                        <li><a href="news.html">AI新闻</a></li>
+                        <li><a href="learn.html">AI学习</a></li>
+                        <li><a href="submit.html">提交工具</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>热门分类</h4>
+                    <ul>
+                        <li><a href="tools.html?category=chatbots">AI聊天机器人</a></li>
+                        <li><a href="tools.html?category=writing">AI写作</a></li>
+                        <li><a href="tools.html?category=image-generation">AI绘画</a></li>
+                        <li><a href="tools.html?category=video">AI视频</a></li>
+                        <li><a href="tools.html?category=code">代码辅助</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="about.html">关于网站</a></li>
+                        <li><a href="disclaimer.html">免责声明</a></li>
+                        <li><a href="privacy.html">隐私政策</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AI工具导航. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

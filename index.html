@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI工具导航 - 发现最适合你的人工智能应用</title>
+    <meta name="description" content="AI工具导航是中文领域最全面的AI工具发现平台，帮助你快速找到适合需求的人工智能应用，节省时间，提高效率。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><i class="fas fa-robot"></i> AI工具导航</a>
+            </div>
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">首页</a></li>
+                    <li><a href="tools.html">工具库</a></li>
+                    <li><a href="news.html">AI新闻</a></li>
+                    <li><a href="learn.html">AI学习</a></li>
+                </ul>
+            </nav>
+            <div class="search-container">
+                <form action="search.html">
+                    <input type="text" placeholder="搜索AI工具..." name="q">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+            <div class="submit-btn">
+                <a href="submit.html" class="btn">提交工具</a>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- 移动端菜单 -->
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="index.html" class="active">首页</a></li>
+            <li><a href="tools.html">工具库</a></li>
+            <li><a href="news.html">AI新闻</a></li>
+            <li><a href="learn.html">AI学习</a></li>
+            <li><a href="submit.html" class="btn">提交工具</a></li>
+        </ul>
+    </div>
+
+    <!-- 英雄区域 -->
+    <section class="hero">
+        <div class="container">
+            <h1>发现最适合你的AI工具</h1>
+            <p>中文领域最全面、最便捷、最值得信赖的AI工具导航平台</p>
+            <div class="search-box">
+                <form action="search.html">
+                    <input type="text" placeholder="搜索AI工具、功能或分类..." name="q" class="big-search">
+                    <button type="submit" class="search-btn">搜索</button>
+                </form>
+            </div>
+            <div class="popular-tags">
+                <span>热门搜索:</span>
+                <a href="search.html?q=AI绘画">AI绘画</a>
+                <a href="search.html?q=ChatGPT">ChatGPT</a>
+                <a href="search.html?q=AI写作">AI写作</a>
+                <a href="search.html?q=语音合成">语音合成</a>
+                <a href="search.html?q=图像生成">图像生成</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心分类 -->
+    <section class="categories">
+        <div class="container">
+            <h2>热门分类</h2>
+            <div class="category-grid">
+                <a href="tools.html?category=chatbots" class="category-card">
+                    <i class="fas fa-comment-dots"></i>
+                    <h3>AI聊天机器人</h3>
+                    <p>智能对话助手，解答问题，生成内容</p>
+                </a>
+                <a href="tools.html?category=writing" class="category-card">
+                    <i class="fas fa-pen-fancy"></i>
+                    <h3>AI写作</h3>
+                    <p>自动生成文章、文案、诗歌等内容</p>
+                </a>
+                <a href="tools.html?category=image-generation" class="category-card">
+                    <i class="fas fa-image"></i>
+                    <h3>AI绘画</h3>
+                    <p>根据描述生成高质量图像和艺术作品</p>
+                </a>
+                <a href="tools.html?category=video" class="category-card">
+                    <i class="fas fa-video"></i>
+                    <h3>AI视频</h3>
+                    <p>视频生成、编辑、转换和增强工具</p>
+                </a>
+                <a href="tools.html?category=audio" class="category-card">
+                    <i class="fas fa-music"></i>
+                    <h3>音频工具</h3>
+                    <p>语音合成、语音识别和音乐生成</p>
+                </a>
+                <a href="tools.html?category=code" class="category-card">
+                    <i class="fas fa-code"></i>
+                    <h3>代码辅助</h3>
+                    <p>代码生成、补全和错误检测</p>
+                </a>
+            </div>
+            <div class="view-all">
+                <a href="tools.html" class="btn-secondary">查看全部分类 <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 推荐工具 -->
+    <section class="featured-tools">
+        <div class="container">
+            <h2>编辑推荐工具</h2>
+            <div class="tool-grid">
+                <!-- 工具卡片1 -->
+                <div class="tool-card">
+                    <div class="tool-logo">
+                        <img src="https://via.placeholder.com/80" alt="ChatGPT">
+                    </div>
+                    <div class="tool-info">
+                        <h3>ChatGPT</h3>
+                        <p>强大的对话生成模型，能回答问题、生成文本和协助创作</p>
+                        <div class="tool-tags">
+                            <span class="tag-free">免费</span>
+                            <span class="tag-popular">热门</span>
+                        </div>
+                    </div>
+                    <div class="tool-actions">
+                        <a href="tool-detail.html?id=chatgpt" class="btn-visit">访问官网</a>
+                    </div>
+                </div>
+
+                <!-- 工具卡片2 -->
+                <div class="tool-card">
+                    <div class="tool-logo">
+                        <img src="https://via.placeholder.com/80" alt="Midjourney">
+                    </div>
+                    <div class="tool-info">
+                        <h3>Midjourney</h3>
+                        <p>顶尖的AI图像生成工具，通过文本描述创建惊人的视觉内容</p>
+                        <div class="tool-tags">
+                            <span class="tag-paid">付费</span>
+                            <span class="tag-popular">热门</span>
+                        </div>
+                    </div>
+                    <div class="tool-actions">
+                        <a href="tool-detail.html?id=midjourney" class="btn-visit">访问官网</a>
+                    </div>
+                </div>
+
+                <!-- 工具卡片3 -->
+                <div class="tool-card">
+                    <div class="tool-logo">
+                        <img src="https://via.placeholder.com/80" alt="豆包">
+                    </div>
+                    <div class="tool-info">
+                        <h3>豆包</h3>
+                        <p>字节跳动开发的智能助手，支持多轮对话和内容生成</p>
+                        <div class="tool-tags">
+                            <span class="tag-free">免费</span>
+                            <span class="tag-chinese">中文</span>
+                        </div>
+                    </div>
+                    <div class="tool-actions">
+                        <a href="tool-detail.html?id=doubao" class="btn-visit">访问官网</a>
+                    </div>
+                </div>
+
+                <!-- 工具卡片4 -->
+                <div class="tool-card">
+                    <div class="tool-logo">
+                        <img src="https://via.placeholder.com/80" alt="讯飞星火">
+                    </div>
+                    <div class="tool-info">
+                        <h3>讯飞星火</h3>
+                        <p>科大讯飞开发的认知智能大模型，支持多领域任务</p>
+                        <div class="tool-tags">
+                            <span class="tag-freemium">免费增值</span>
+                            <span class="tag-chinese">中文</span>
+                        </div>
+                    </div>
+                    <div class="tool-actions">
+                        <a href="tool-detail.html?id=xunfei" class="btn-visit">访问官网</a>
+                    </div>
+                </div>
+            </div>
+            <div class="view-all">
+                <a href="tools.html" class="btn-secondary">查看更多工具 <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 最新工具 -->
+    <section class="latest-tools">
+        <div class="container">
+            <h2>最新收录工具</h2>
+            <div class="tool-list">
+                <!-- 工具列表项1 -->
+                <div class="tool-list-item">
+                    <div class="tool-list-logo">
+                        <img src="https://via.placeholder.com/60" alt="Claude">
+                    </div>
+                    <div class="tool-list-info">
+                        <h3><a href="tool-detail.html?id=claude">Claude</a></h3>
+                        <p>Anthropic开发的AI助手，擅长长文本处理和复杂推理</p>
+                        <div class="tool-list-tags">
+                            <span class="tag-paid">付费</span>
+                        </div>
+                    </div>
+                    <div class="tool-list-date">
+                        2025-08-25
+                    </div>
+                </div>
+
+                <!-- 工具列表项2 -->
+                <div class="tool-list-item">
+                    <div class="tool-list-logo">
+                        <img src="https://via.placeholder.com/60" alt="通义千问">
+                    </div>
+                    <div class="tool-list-info">
+                        <h3><a href="tool-detail.html?id=qianwen">通义千问</a></h3>
+                        <p>阿里巴巴开发的大语言模型，支持多语言和多模态交互</p>
+                        <div class="tool-list-tags">
+                            <span class="tag-freemium">免费增值</span>
+                            <span class="tag-chinese">中文</span>
+                        </div>
+                    </div>
+                    <div class="tool-list-date">
+                        2025-08-24
+                    </div>
+                </div>
+
+                <!-- 工具列表项3 -->
+                <div class="tool-list-item">
+                    <div class="tool-list-logo">
+                        <img src="https://via.placeholder.com/60" alt="文心一言">
+                    </div>
+                    <div class="tool-list-info">
+                        <h3><a href="tool-detail.html?id=ernie">文心一言</a></h3>
+                        <p>百度开发的生成式对话产品，支持图文生成和多轮对话</p>
+                        <div class="tool-list-tags">
+                            <span class="tag-free">免费</span>
+                            <span class="tag-chinese">中文</span>
+                        </div>
+                    </div>
+                    <div class="tool-list-date">
+                        2025-08-23
+                    </div>
+                </div>
+            </div>
+            <div class="view-all">
+                <a href="tools.html?sort=latest" class="btn-secondary">查看全部最新工具 <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 网站介绍 -->
+    <section class="about-site">
+        <div class="container">
+            <h2>关于AI工具导航</h2>
+            <p>AI工具导航致力于打造中文领域内最全面、最便捷、最值得信赖的AI工具导航与发现平台。我们聚合了海量AI工具，通过多维度、精细化的分类体系，帮助用户快速定位目标工具，节省四处搜寻的时间。</p>
+            <div class="about-features">
+                <div class="about-feature">
+                    <i class="fas fa-sitemap"></i>
+                    <h3>聚合</h3>
+                    <p>一站式收录海量AI工具，节省用户四处搜寻的时间</p>
+                </div>
+                <div class="about-feature">
+                    <i class="fas fa-filter"></i>
+                    <h3>分类与筛选</h3>
+                    <p>通过多维度、精细化的分类体系，帮助用户快速定位目标工具</p>
+                </div>
+                <div class="about-feature">
+                    <i class="fas fa-compass"></i>
+                    <h3>发现与探索</h3>
+                    <p>通过榜单、标签、专题等形式，帮助用户发现新的、热门的AI工具</p>
+                </div>
+                <div class="about-feature">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>信息标准化</h3>
+                    <p>为每个工具提供统一格式的关键信息，便于用户比较和决策</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html"><i class="fas fa-robot"></i> AI工具导航</a>
+                    <p>发现最适合你的AI工具</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="tools.html">工具库</a></li>
+                        <li><a href="news.html">AI新闻</a></li>
+                        <li><a href="learn.html">AI学习</a></li>
+                        <li><a href="submit.html">提交工具</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>热门分类</h4>
+                    <ul>
+                        <li><a href="tools.html?category=chatbots">AI聊天机器人</a></li>
+                        <li><a href="tools.html?category=writing">AI写作</a></li>
+                        <li><a href="tools.html?category=image-generation">AI绘画</a></li>
+                        <li><a href="tools.html?category=video">AI视频</a></li>
+                        <li><a href="tools.html?category=code">代码辅助</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="about.html">关于网站</a></li>
+                        <li><a href="disclaimer.html">免责声明</a></li>
+                        <li><a href="privacy.html">隐私政策</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AI工具导航. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

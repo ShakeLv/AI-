@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>提交工具 - AI工具导航</title>
+    <meta name="description" content="提交您的AI工具到我们的平台，获取更多曝光和用户。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><i class="fas fa-robot"></i> AI工具导航</a>
+            </div>
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="tools.html">工具库</a></li>
+                    <li><a href="news.html">AI新闻</a></li>
+                    <li><a href="learn.html">AI学习</a></li>
+                </ul>
+            </nav>
+            <div class="search-container">
+                <form action="search.html">
+                    <input type="text" placeholder="搜索AI工具..." name="q">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+            <div class="submit-btn">
+                <a href="submit.html" class="btn active">提交工具</a>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- 移动端菜单 -->
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="tools.html">工具库</a></li>
+            <li><a href="news.html">AI新闻</a></li>
+            <li><a href="learn.html">AI学习</a></li>
+            <li><a href="submit.html" class="btn active">提交工具</a></li>
+        </ul>
+    </div>
+
+    <!-- 提交工具页面内容 -->
+    <main class="submit-page">
+        <div class="container">
+            <h1>提交AI工具</h1>
+            <p>感谢您提交AI工具！我们会在审核通过后将其添加到我们的平台。</p>
+
+            <div class="submit-form-container">
+                <form id="tool-submit-form" class="tool-submit-form">
+                    <div class="form-group">
+                        <label for="tool-name">工具名称 *</label>
+                        <input type="text" id="tool-name" name="tool-name" required placeholder="请输入工具名称">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tool-slogan">一句话简介 *</label>
+                        <input type="text" id="tool-slogan" name="tool-slogan" required placeholder="请输入一句话简介（不超过50字）">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tool-description">详细描述 *</label>
+                        <textarea id="tool-description" name="tool-description" rows="5" required placeholder="请详细描述工具的功能、特点和使用场景"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tool-website">官网链接 *</label>
+                        <input type="url" id="tool-website" name="tool-website" required placeholder="请输入工具官方网站URL">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tool-logo">Logo URL</label>
+                        <input type="url" id="tool-logo" name="tool-logo" placeholder="请输入工具Logo的URL（可选）">
+                    </div>
+
+                    <div class="form-group">
+                        <label>分类 *</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="chatbots">
+                                AI聊天机器人
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="writing">
+                                AI写作
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="image-generation">
+                                AI绘画/图像生成
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="video">
+                                AI视频
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="audio">
+                                音频工具
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="code">
+                                代码辅助
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="design">
+                                设计工具
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="education">
+                                教育工具
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pricing-type">付费模式 *</label>
+                        <select id="pricing-type" name="pricing-type" required>
+                            <option value="">请选择付费模式</option>
+                            <option value="free">免费</option>
+                            <option value="freemium">免费增值</option>
+                            <option value="paid">付费</option>
+                            <option value="open-source">开源</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>支持平台 *</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="platform" value="web">
+                                Web
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="platform" value="ios">
+                                iOS
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="platform" value="android">
+                                Android
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="platform" value="desktop">
+                                桌面应用
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="platform" value="api">
+                                API
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>支持语言 *</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="language" value="chinese" checked>
+                                中文
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="language" value="english">
+                                英文
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="language" value="other">
+                                其他（请在下方注明）
+                            </label>
+                        </div>
+                        <input type="text" id="other-language" name="other-language" placeholder="请注明其他支持的语言（可选）">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tool-features">主要功能 *</label>
+                        <textarea id="tool-features" name="tool-features" rows="3" required placeholder="请列出工具的主要功能，每行一个功能"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="submitter-email">您的邮箱 *</label>
+                        <input type="email" id="submitter-email" name="submitter-email" required placeholder="请输入您的邮箱，方便我们联系您进行审核">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-item terms">
+                            <input type="checkbox" name="terms" required>
+                            我同意<a href="terms.html" target="_blank">服务条款</a>和<a href="privacy.html" target="_blank">隐私政策</a>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn primary submit-button">提交工具</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html"><i class="fas fa-robot"></i> AI工具导航</a>
+                    <p>发现最适合你的AI工具</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="tools.html">工具库</a></li>
+                        <li><a href="news.html">AI新闻</a></li>
+                        <li><a href="learn.html">AI学习</a></li>
+                        <li><a href="submit.html">提交工具</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>热门分类</h4>
+                    <ul>
+                        <li><a href="tools.html?category=chatbots">AI聊天机器人</a></li>
+                        <li><a href="tools.html?category=writing">AI写作</a></li>
+                        <li><a href="tools.html?category=image-generation">AI绘画</a></li>
+                        <li><a href="tools.html?category=video">AI视频</a></li>
+                        <li><a href="tools.html?category=code">代码辅助</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="about.html">关于网站</a></li>
+                        <li><a href="disclaimer.html">免责声明</a></li>
+                        <li><a href="privacy.html">隐私政策</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AI工具导航. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI工具库 - 发现最适合你的人工智能应用</title>
+    <meta name="description" content="AI工具库收录了中文领域最全面的AI工具，提供多维度筛选功能，帮助你快速找到适合需求的人工智能应用。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><i class="fas fa-robot"></i> AI工具导航</a>
+            </div>
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="tools.html" class="active">工具库</a></li>
+                    <li><a href="news.html">AI新闻</a></li>
+                    <li><a href="learn.html">AI学习</a></li>
+                </ul>
+            </nav>
+            <div class="search-container">
+                <form action="search.html">
+                    <input type="text" placeholder="搜索AI工具..." name="q">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+            <div class="submit-btn">
+                <a href="submit.html" class="btn">提交工具</a>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- 移动端菜单 -->
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="tools.html" class="active">工具库</a></li>
+            <li><a href="news.html">AI新闻</a></li>
+            <li><a href="learn.html">AI学习</a></li>
+            <li><a href="submit.html" class="btn">提交工具</a></li>
+        </ul>
+    </div>
+
+    <!-- 工具库页面内容 -->
+    <main class="tools-page">
+        <div class="container">
+            <h1>AI工具库</h1>
+            <p>发现最适合你的人工智能工具，提高工作效率和创造力</p>
+
+            <div class="tools-container">
+                <!-- 筛选器侧边栏 -->
+                <aside class="filters-sidebar">
+                    <h3 class="filters-title">筛选器</h3>
+
+                    <div class="filter-group">
+                        <h4>分类</h4>
+                        <div class="checkbox-group">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="chatbots">
+                                AI聊天机器人
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="writing">
+                                AI写作
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="image-generation">
+                                AI绘画/图像生成
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="video">
+                                AI视频
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="audio">
+                                音频工具
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="code">
+                                代码辅助
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="design">
+                                设计工具
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="category" value="education">
+                                教育工具
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>付费模式</h4>
+                        <div class="checkbox-group">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="pricing" value="free">
+                                免费
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="pricing" value="freemium">
+                                免费增值
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="pricing" value="paid">
+                                付费
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="pricing" value="open-source">
+                                开源
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>支持语言</h4>
+                        <div class="checkbox-group">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="language" value="chinese">
+                                中文
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="language" value="english">
+                                英文
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>平台</h4>
+                        <div class="checkbox-group">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="platform" value="web">
+                                Web
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="platform" value="ios">
+                                iOS
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="platform" value="android">
+                                Android
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="platform" value="desktop">
+                                桌面应用
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="platform" value="api">
+                                API
+                            </label>
+                        </div>
+                    </div>
+
+                    <button class="apply-filters">应用筛选</button>
+                </aside>
+
+                <!-- 工具内容区 -->
+                <div class="tools-content">
+                    <div class="tools-header">
+                        <h2>全部工具</h2>
+                        <div class="view-toggle">
+                            <button class="view-btn grid active"><i class="fas fa-th-large"></i></button>
+                            <button class="view-btn list"><i class="fas fa-list"></i></button>
+                        </div>
+                        <div class="sort-dropdown">
+                            <button class="sort-btn">
+                                排序方式 <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- 网格视图 -->
+                    <div class="tool-grid">
+                        <!-- 工具卡片会通过JavaScript动态加载 -->
+                    </div>
+
+                    <!-- 列表视图 -->
+                    <div class="tool-list" style="display: none;">
+                        <!-- 工具列表项会通过JavaScript动态加载 -->
+                    </div>
+
+                    <!-- 分页 -->
+                    <div class="pagination">
+                        <a href="#" class="pagination-btn"><i class="fas fa-chevron-left"></i></a>
+                        <a href="#" class="pagination-btn active">1</a>
+                        <a href="#" class="pagination-btn">2</a>
+                        <a href="#" class="pagination-btn">3</a>
+                        <span class="pagination-ellipsis">...</span>
+                        <a href="#" class="pagination-btn">10</a>
+                        <a href="#" class="pagination-btn"><i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html"><i class="fas fa-robot"></i> AI工具导航</a>
+                    <p>发现最适合你的AI工具</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="tools.html">工具库</a></li>
+                        <li><a href="news.html">AI新闻</a></li>
+                        <li><a href="learn.html">AI学习</a></li>
+                        <li><a href="submit.html">提交工具</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>热门分类</h4>
+                    <ul>
+                        <li><a href="tools.html?category=chatbots">AI聊天机器人</a></li>
+                        <li><a href="tools.html?category=writing">AI写作</a></li>
+                        <li><a href="tools.html?category=image-generation">AI绘画</a></li>
+                        <li><a href="tools.html?category=video">AI视频</a></li>
+                        <li><a href="tools.html?category=code">代码辅助</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="about.html">关于网站</a></li>
+                        <li><a href="disclaimer.html">免责声明</a></li>
+                        <li><a href="privacy.html">隐私政策</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AI工具导航. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

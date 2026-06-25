@@ -197,6 +197,29 @@ const toolsData = [
             'https://via.placeholder.com/600x400?text=豆包+Screenshot+1',
             'https://via.placeholder.com/600x400?text=豆包+Screenshot+2'
         ]
+    },
+    {
+        id: 'remio',
+        name: 'Remio',
+        logo: 'https://via.placeholder.com/80',
+        slogan: '本地优先的 AI 记忆和个人知识库',
+        description: 'Remio 是一款本地优先的 AI 记忆和个人知识库桌面应用，可以解析文件、网页、录音、邮件、消息、图片和笔记，并建立本地索引和向量，帮助用户快速检索聚焦的个人上下文，减少反复扫描文件夹或把整份文档放进 prompt 的 token 成本。',
+        url: 'https://remio.ai/',
+        categories: ['知识库', '效率工具'],
+        tags: ['免费增值', '知识库', '本地优先'],
+        pricing: '免费增值',
+        features: [
+            '多格式文件和网页解析',
+            '本地索引和向量检索',
+            '个人上下文快速召回',
+            '适合研究、会议、邮件和资料管理'
+        ],
+        platforms: ['macOS', 'Windows'],
+        languages: ['中文', '英文'],
+        screenshots: [
+            'https://via.placeholder.com/600x400?text=Remio+Screenshot+1',
+            'https://via.placeholder.com/600x400?text=Remio+Screenshot+2'
+        ]
     }
 ];
 
